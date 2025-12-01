@@ -1,0 +1,17 @@
+com\facturacion\repository\ProductoRepository.class
+com\facturacion\model\LineaComprobante.class
+com\facturacion\model\Comprobante.class
+com\facturacion\dto\ComprobanteRequest$LineaRequest.class
+com\facturacion\dto\ComprobanteRequest$ClienteRef.class
+com\facturacion\repository\ClienteRepository.class
+com\facturacion\dto\ComprobanteResponse$LineaInfo.class
+com\facturacion\dto\ComprobanteResponse.class
+com\facturacion\model\Producto.class
+com\facturacion\dto\ComprobanteRequest$ProductoRef.class
+com\facturacion\controller\ComprobanteController.class
+com\facturacion\dto\ComprobanteRequest.class
+com\facturacion\repository\ComprobanteRepository.class
+com\facturacion\FacturacionApplication.class
+com\facturacion\config\DataLoader.class
+com\facturacion\model\Cliente.class
+com\facturacion\service\ComprobanteService.class

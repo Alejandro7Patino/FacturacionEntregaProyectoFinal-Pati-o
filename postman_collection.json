@@ -1,0 +1,94 @@
+{
+  "info": {
+    "name": "FacturacionEntregaProyectoFinalPati\u00f1o",
+    "_postman_id": "f9d2e8a2-0000-0000-0000-000000000000",
+    "description": "Colecci\u00f3n para probar el proyecto",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Crear cliente",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"nombre\": \"Cliente Prueba\" }"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/clientes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clientes"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crear producto",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"nombre\": \"Vela A\", \"precio\": 500.00, \"stock\": 10 }"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/productos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "productos"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crear comprobante",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\\n  \"cliente\": { \"clienteid\": 1 },\\n  \"lineas\": [ { \\\"cantidad\\\": 2, \\\"producto\\\": { \\\"productoid\\\": 1 } } ]\\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/comprobantes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "comprobantes"
+          ]
+        }
+      }
+    }
+  ]
+}
